@@ -35,6 +35,9 @@ planted bug. We ignore duplicate mentions.
 
 That is the only number we trust. More text is not a better result.
 
+Round 3 wrote 72 findings, and they cover about 110 bugs. That is not a mistake.
+[Here is why the two numbers differ](score.md).
+
 ---
 
 ## The one idea that matters most
@@ -57,5 +60,7 @@ Rounds 2 and 3 are both ways to make the agent better at finding "the rule".
 1. [Round 1 — the start](round-1.md)
 2. [Round 2 — read more](round-2.md)
 3. [Round 3 — read like a reviewer](round-3.md)
+4. [How we count the score](score.md) — why the report says 72 and the score says ~110
+5. [What I built](my-work.md) — my side: what changed, and why
 
 Back to [STATUS.md](../STATUS.md)

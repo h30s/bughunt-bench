@@ -2,6 +2,7 @@
 
 **Score: about 110, out of 250.** More than twice Claude's 47.
 The report wrote 72 findings. One was later taken back (it was wrong), so 71 stay.
+Those findings cover about 110 of the 250 planted bugs: [why 72 and 110 differ](score.md).
 
 Same files read as round 2 (168). The reading got smarter, not wider.
 
